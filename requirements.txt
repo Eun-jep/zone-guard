@@ -1,0 +1,4 @@
+ultralytics==8.4.237
+opencv-python==5.1.0.95
+numpy==2.5.5
+lap==0.5.14

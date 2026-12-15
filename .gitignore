@@ -1,0 +1,16 @@
+# 사람이 찍힌 자료는 올리지 않기 (개인정보)
+videos/
+videos_old/
+events/
+results/clip09_check.jpg
+
+# 개인 메모 (올리지 않기)
+HANDOFF.md
+PLAN.md
+
+# 설치/자동 생성 파일
+.venv/
+__pycache__/
+*.pt
+*.onnx
+zone.json
